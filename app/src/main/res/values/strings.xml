@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">FrameLab</string>
+
+    <!-- Permission & Onboarding -->
+    <string name="permission_title">See Every Great Shot</string>
+    <string name="permission_subtitle">Real-time on-device ML tracks focal points, evaluates lighting, and guides your framing with Rule of Thirds overlays.</string>
+    <string name="permission_cta_camera">Enable Camera</string>
+    <string name="permission_cta_pick_photo">Analyze a Photo</string>
+    <string name="permission_denied_title">Camera Access Needed</string>
+    <string name="permission_denied_body">Allow camera access in Settings to run live composition and lighting guidance, or import any photo to analyze.</string>
+    <string name="permission_open_settings">Open Settings</string>
+    <string name="permission_privacy_note">100% on-device analysis. Frames never leave your phone.</string>
+
+    <!-- Lens / Analysis Modes -->
+    <string name="mode_auto">Auto</string>
+    <string name="mode_portrait">Portrait</string>
+    <string name="mode_subject">Subject</string>
+    <string name="mode_scene">Scene</string>
+
+    <!-- Grid Modes -->
+    <string name="grid_thirds">Thirds</string>
+    <string name="grid_golden">Golden</string>
+    <string name="grid_diagonal">Diagonal</string>
+    <string name="grid_off">Off</string>
+
+    <!-- Camera Controls & Content Descriptions -->
+    <string name="cd_shutter">Capture photo</string>
+    <string name="cd_flip_camera">Switch camera lens</string>
+    <string name="cd_flash_mode">Toggle flash mode</string>
+    <string name="cd_open_gallery">Open analyzed shot gallery</string>
+    <string name="cd_open_settings">Open coach settings</string>
+    <string name="cd_grid_mode">Cycle composition grid</string>
+    <string name="cd_toggle_lighting">Toggle lighting coach panel</string>
+    <string name="cd_toggle_ml">Toggle ML overlay</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_share">Share photo</string>
+    <string name="cd_delete">Delete shot record</string>
+    <string name="cd_pick_photo">Pick photo from device to analyze</string>
+    <string name="cd_auto_capture">Toggle auto-capture on great shot</string>
+    <string name="cd_toggle_overlay">Toggle composition overlay</string>
+
+    <!-- HUD & Coach Labels -->
+    <string name="score_label">SCORE</string>
+    <string name="lighting_label">LIGHT</string>
+    <string name="ev_label">EV</string>
+    <string name="level_label">LEVEL</string>
+    <string name="auto_snap_label">Auto-Snap</string>
+    <string name="shot_locked">SHOT LOCKED</string>
+    <string name="apply_ev_action">Apply %1$s EV</string>
+    <string name="reset_ev">Reset EV</string>
+    <string name="dismiss_tip">Dismiss</string>
+    <string name="lighting_coach_title">Lighting Analysis</string>
+    <string name="composition_coach_title">Rule of Thirds Coach</string>
+    <string name="metric_exposure">Exposure</string>
+    <string name="metric_shadows">Shadows</string>
+    <string name="metric_highlights">Highlights</string>
+    <string name="metric_contrast">Contrast</string>
+    <string name="metric_balance">Balance</string>
+    <string name="metric_thirds">Thirds Fit</string>
+    <string name="metric_horizon">Horizon</string>
+
+    <!-- Gallery & Detail -->
+    <string name="gallery_title">Shot Critique</string>
+    <string name="gallery_subtitle">Analyzed captures &amp; imported photos</string>
+    <string name="gallery_empty_title">No Shots Yet</string>
+    <string name="gallery_empty_body">Capture with live ML guidance or import a photo from your library for instant Rule of Thirds and lighting scores.</string>
+    <string name="gallery_filter_all">All</string>
+    <string name="gallery_filter_great">80+ Score</string>
+    <string name="gallery_filter_captured">Captured</string>
+    <string name="gallery_filter_imported">Imported</string>
+    <string name="gallery_import_button">Analyze Photo</string>
+    <string name="gallery_analyzing">Running ML composition &amp; lighting check…</string>
+    <string name="detail_title">Shot Breakdown</string>
+    <string name="detail_recommendations">Key Recommendations</string>
+    <string name="detail_composition">Composition</string>
+    <string name="detail_lighting">Lighting</string>
+    <string name="detail_focal_subject">Primary Focal Point</string>
+    <string name="detail_delete_confirm_title">Remove shot record?</string>
+    <string name="detail_delete_confirm_body">This removes the shot from your FrameLab critique history.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Remove</string>
+    <string name="action_done">Done</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Studio Coach</string>
+    <string name="settings_section_overlays">Viewfinder Overlays</string>
+    <string name="settings_show_vectors">Framing Vectors &amp; Arrows</string>
+    <string name="settings_show_vectors_desc">Draw directional arrows toward the nearest power point</string>
+    <string name="settings_show_histogram">Live Luminance Histogram</string>
+    <string name="settings_show_histogram_desc">Display real-time exposure distribution curve</string>
+    <string name="settings_show_horizon">Horizon Level Line</string>
+    <string name="settings_show_horizon_desc">Use device sensors to detect camera tilt</string>
+    <string name="settings_section_assist">Smart Capture Assist</string>
+    <string name="settings_haptics">Haptic Lock Pulse</string>
+    <string name="settings_haptics_desc">Subtle vibration when focal point locks on a third</string>
+    <string name="settings_auto_capture">Auto-Snap Great Shots</string>
+    <string name="settings_auto_capture_desc">Automatically capture when score stays above threshold</string>
+    <string name="settings_threshold_label">Auto-Snap Score Threshold: %1$d</string>
+    <string name="settings_section_guides">Composition Quick Guide</string>
+    <string name="guide_thirds_title">Rule of Thirds</string>
+    <string name="guide_thirds_body">Place eyes or key subjects on one of the four glowing intersections instead of dead center for natural visual tension.</string>
+    <string name="guide_shadows_title">Softening Harsh Shadows</string>
+    <string name="guide_shadows_body">When left/right brightness imbalance exceeds 35%, turn 30°–45° toward the light source or step into open shade.</string>
+    <string name="guide_backlit_title">Fixing Backlighting</string>
+    <string name="guide_backlit_body">If bright edges overpower your subject, tap the subject to meter exposure or shift position so the light falls at an angle.</string>
+    <string name="saved_toast">Saved to Pictures/FrameLab (Score %1$d)</string>
+    <string name="capture_failed">Could not capture photo. Please try again.</string>
+    <string name="import_failed">Could not analyze that photo.</string>
+    <string name="camera_unavailable">Camera unavailable on this device. You can still analyze photos from your gallery.</string>
+</resources>

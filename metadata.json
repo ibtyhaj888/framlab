@@ -1,0 +1,6 @@
+{
+  "name": "FrameLab",
+  "description": "Real-time ML camera composition coach with Rule of Thirds focal-point tracking, lighting analysis, and live framing suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
